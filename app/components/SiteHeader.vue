@@ -4,6 +4,7 @@ import { ref } from 'vue'
 const isMobileMenuOpen = ref(false)
 const isDesktopProductsHovered = ref(false)
 const isMobileProductsOpen = ref(false)
+const isDesktopToolsHovered = ref(false)
 
 // گرفتن داینامیک دسته‌ها از دیتابیس
 const { data: categories } = await useFetch('/api/categories')
@@ -18,6 +19,7 @@ const toggleMobileSubcategory = (id: number) => {
 const closeMobileMenu = () => {
   isMobileMenuOpen.value = false
   isMobileProductsOpen.value = false
+  isDesktopToolsHovered.value = false
 }
 </script>
 
@@ -56,7 +58,7 @@ const closeMobileMenu = () => {
               
               <div class="mb-5 border-b border-white/5 pb-4 flex justify-between items-center shrink-0">
                 <span class="text-zinc-400 text-xs font-mono">دسته‌بندی جامع محصولات</span>
-                <NuxtLink itemprop="url" to="/category" class="inline-flex items-center gap-1 text-sm font-black text-white hover:text-[#ff477e] transition-colors">
+                <NuxtLink itemprop="url" to="/category/ورق-استیل" class="inline-flex items-center gap-1 text-sm font-black text-white hover:text-[#ff477e] transition-colors">
                   <span>مشاهده همه محصولات</span>
                   <span>⟵</span>
                 </NuxtLink>
@@ -99,8 +101,84 @@ const closeMobileMenu = () => {
         <li itemprop="name">
           <NuxtLink itemprop="url" to="/contact" class="text-sm font-bold text-zinc-300 hover:text-white transition-colors">تماس با ما</NuxtLink>
         </li>
-        <li itemprop="name">
-          <NuxtLink itemprop="url" to="/calculator" class="text-sm font-bold text-zinc-300 hover:text-white transition-colors py-2 px-3 bg-[#84012B] hover:bg-[#740025] rounded-sm">محاسبه گر</NuxtLink>
+        <li 
+          class="h-full flex items-center relative"
+          @mouseenter="isDesktopToolsHovered = true"
+          @mouseleave="isDesktopToolsHovered = false"
+        >
+          <button 
+            type="button" 
+            class="cursor-pointer text-xs font-bold text-white transition-all py-2 px-3.5 bg-[#84012B]/40 hover:bg-[#84012B] border border-[#ff477e]/40 rounded-lg flex items-center gap-1.5 shadow-[0_2px_10px_rgba(132,1,43,0.3)]"
+          >
+            <span class="w-1.5 h-1.5 rounded-full bg-[#ff477e] animate-pulse"></span>
+            <span>ابزارهای مهندسی</span>
+            <svg class="w-3.5 h-3.5 transition-transform duration-200" :class="isDesktopToolsHovered ? 'rotate-180 text-[#ff477e]' : ''" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+          </button>
+
+          <Transition name="dropdown">
+            <div 
+              v-show="isDesktopToolsHovered" 
+              class="absolute top-[68px] left-0 w-80 bg-[#0a0a0c]/98 backdrop-blur-xl border border-white/10 rounded-2xl shadow-2xl p-3.5 cursor-default z-50"
+            >
+              <div class="px-2.5 py-1.5 border-b border-white/5 mb-2 flex items-center justify-between">
+                <span class="text-[11px] font-mono text-zinc-400 font-bold uppercase tracking-wider">Engineering Suite</span>
+                <span class="text-[10px] px-2 py-0.5 rounded-full bg-[#ff477e]/15 text-[#ff477e] border border-[#ff477e]/20 font-bold">آنلاین و رایگان</span>
+              </div>
+
+              <div class="flex flex-col gap-1.5">
+                <NuxtLink 
+                  to="/calculator" 
+                  class="flex items-start gap-3 p-2.5 rounded-xl hover:bg-white/5 transition-colors group"
+                  @click="isDesktopToolsHovered = false"
+                >
+                  <div class="w-9 h-9 rounded-xl bg-[#84012B]/20 border border-[#ff477e]/30 flex items-center justify-center shrink-0 text-base group-hover:scale-110 transition-transform">
+                    📐
+                  </div>
+                  <div>
+                    <div class="text-xs font-bold text-white group-hover:text-[#ff477e] transition-colors flex items-center gap-1.5">
+                      <span>محاسبه‌گر وزن استیل</span>
+                      <span class="text-[9px] px-1.5 py-0.2 rounded bg-white/10 text-amber-300 font-mono">v2.1</span>
+                    </div>
+                    <p class="text-[11px] text-zinc-400 leading-snug mt-0.5">محاسبه آنلاین وزن ورق، لوله، قوطی و میلگرد</p>
+                  </div>
+                </NuxtLink>
+
+                <NuxtLink 
+                  to="/comparator" 
+                  class="flex items-start gap-3 p-2.5 rounded-xl hover:bg-white/5 transition-colors group"
+                  @click="isDesktopToolsHovered = false"
+                >
+                  <div class="w-9 h-9 rounded-xl bg-cyan-500/10 border border-cyan-500/30 flex items-center justify-center shrink-0 text-base group-hover:scale-110 transition-transform">
+                    ⚖️
+                  </div>
+                  <div>
+                    <div class="text-xs font-bold text-white group-hover:text-cyan-400 transition-colors flex items-center gap-1.5">
+                      <span>مقایسه‌گر تعاملی آلیاژها</span>
+                      <span class="text-[9px] px-1.5 py-0.2 rounded bg-cyan-500/20 text-cyan-300 font-bold">جدید</span>
+                    </div>
+                    <p class="text-[11px] text-zinc-400 leading-snug mt-0.5">آنالیز و مقایسه ۳۰۴، ۳۱۶، ۳۱۰s، ۴۳۰ و ۲۰۱</p>
+                  </div>
+                </NuxtLink>
+
+                <NuxtLink 
+                  to="/standards" 
+                  class="flex items-start gap-3 p-2.5 rounded-xl hover:bg-white/5 transition-colors group"
+                  @click="isDesktopToolsHovered = false"
+                >
+                  <div class="w-9 h-9 rounded-xl bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center shrink-0 text-base group-hover:scale-110 transition-transform">
+                    📚
+                  </div>
+                  <div>
+                    <div class="text-xs font-bold text-white group-hover:text-emerald-400 transition-colors flex items-center gap-1.5">
+                      <span>استانداردها و دانلود کاتالوگ</span>
+                      <span class="text-[9px] px-1.5 py-0.2 rounded bg-emerald-500/20 text-emerald-300 font-bold">PDF</span>
+                    </div>
+                    <p class="text-[11px] text-zinc-400 leading-snug mt-0.5">جدول ASTM به DIN و جدول اشتال اختصاصی</p>
+                  </div>
+                </NuxtLink>
+              </div>
+            </div>
+          </Transition>
         </li>
       </ul>
 
@@ -144,7 +222,7 @@ const closeMobileMenu = () => {
             <Transition name="accordion">
               <ul v-show="isMobileProductsOpen" class="bg-[#0a0a0c] rounded-lg mt-2 border border-white/10 overflow-hidden">
                 <li>
-                  <NuxtLink to="/category" class="block py-4 px-4 text-sm font-black text-white bg-[#84012B] shadow-[0_4px_14px_0_rgba(132,1,43,0.39)]" @click="closeMobileMenu">
+                  <NuxtLink to="/category/ورق-استیل" class="block py-4 px-4 text-sm font-black text-white bg-[#84012B] shadow-[0_4px_14px_0_rgba(132,1,43,0.39)]" @click="closeMobileMenu">
                     مشاهده همه محصولات ⟵
                   </NuxtLink>
                 </li>
@@ -186,6 +264,48 @@ const closeMobileMenu = () => {
             <NuxtLink to="/contact" class="mobile-link block py-3 text-lg font-bold text-zinc-200" @click="closeMobileMenu">تماس با ما</NuxtLink>
           </li>
         </ul>
+
+        <!-- جعبه‌ابزار مهندسی در موبایل -->
+        <div class="mx-6 my-2 p-4 bg-[#0a0a0c] rounded-2xl border border-white/10 shadow-lg">
+          <span class="text-xs font-mono text-[#ff477e] font-bold block mb-3">⚡ جعبه‌ابزار و استانداردهای مهندسی:</span>
+          <div class="flex flex-col gap-2">
+            <NuxtLink 
+              to="/calculator" 
+              class="flex items-center justify-between p-3 bg-white/5 hover:bg-white/10 rounded-xl text-xs font-bold text-white transition-colors" 
+              @click="closeMobileMenu"
+            >
+              <span class="flex items-center gap-2.5">
+                <span class="text-base">📐</span>
+                <span>محاسبه‌گر آنلاین وزن استیل</span>
+              </span>
+              <span class="text-[#ff477e] font-mono">⟵</span>
+            </NuxtLink>
+
+            <NuxtLink 
+              to="/comparator" 
+              class="flex items-center justify-between p-3 bg-white/5 hover:bg-white/10 rounded-xl text-xs font-bold text-white transition-colors" 
+              @click="closeMobileMenu"
+            >
+              <span class="flex items-center gap-2.5">
+                <span class="text-base">⚖️</span>
+                <span>مقایسه‌گر تعاملی آلیاژها (304 vs 316)</span>
+              </span>
+              <span class="text-cyan-400 font-mono">⟵</span>
+            </NuxtLink>
+
+            <NuxtLink 
+              to="/standards" 
+              class="flex items-center justify-between p-3 bg-white/5 hover:bg-white/10 rounded-xl text-xs font-bold text-white transition-colors" 
+              @click="closeMobileMenu"
+            >
+              <span class="flex items-center gap-2.5">
+                <span class="text-base">📚</span>
+                <span>مرجع استانداردها و کاتالوگ‌ها (ASTM/DIN)</span>
+              </span>
+              <span class="text-emerald-400 font-mono">⟵</span>
+            </NuxtLink>
+          </div>
+        </div>
 
         <div class="px-6 mt-4 flex flex-col gap-3">
           <a href="tel:02166393755" class="block w-full py-4 text-center bg-[#84012B] text-white font-bold rounded-xl active:scale-95 transition-transform flex items-center justify-center gap-2" @click="closeMobileMenu">

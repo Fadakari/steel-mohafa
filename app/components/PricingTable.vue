@@ -515,7 +515,7 @@ const closeChart = () => {
               <td class="px-4 py-3 text-left">
                 <div class="flex items-center justify-end gap-3">
                   <template v-if="needsCallForPrice(product)">
-                    <a href="tel:02112345678" class="text-yellow-500 bg-yellow-500/10 px-3 py-1 rounded border border-yellow-500/20 text-xs font-bold hover:bg-yellow-500 hover:text-black transition-colors inline-flex items-center gap-1">
+                    <a href="tel:02166393755" class="text-yellow-500 bg-yellow-500/10 px-3 py-1 rounded border border-yellow-500/20 text-xs font-bold hover:bg-yellow-500 hover:text-black transition-colors inline-flex items-center gap-1">
                       <span class="iconify lucide--phone text-xs"></span>
                       استعلامی
                     </a>
@@ -542,7 +542,7 @@ const closeChart = () => {
               </td>
 
               <td class="px-4 py-3 text-center">
-                <a href="tel:02112345678" class="inline-flex items-center justify-center bg-zinc-800 group-hover:bg-[#84012B] text-white px-4 py-1.5 rounded-lg text-xs font-bold transition-all shadow-lg hover:shadow-[#84012B]/20">
+                <a href="tel:02166393755" class="inline-flex items-center justify-center bg-zinc-800 group-hover:bg-[#84012B] text-white px-4 py-1.5 rounded-lg text-xs font-bold transition-all shadow-lg hover:shadow-[#84012B]/20">
                   تماس
                 </a>
               </td>
@@ -582,7 +582,7 @@ const closeChart = () => {
              <div class="flex justify-between items-center mt-2 pt-3 border-t border-zinc-800/50">
                 <div class="text-left">
                    <template v-if="needsCallForPrice(product)">
-                      <a href="tel:02112345678" class="text-yellow-500 font-bold text-sm bg-yellow-500/10 px-3 py-1.5 rounded-lg border border-yellow-500/20">استعلام تلفنی</a>
+                      <a href="tel:02166393755" class="text-yellow-500 font-bold text-sm bg-yellow-500/10 px-3 py-1.5 rounded-lg border border-yellow-500/20">استعلام تلفنی</a>
                    </template>
                    <template v-else>
                       <div class="font-black text-xl tracking-tight transition-colors" :class="showVat ? 'text-amber-400' : 'text-white'">
@@ -598,7 +598,7 @@ const closeChart = () => {
                   <button aria-label="نمودار تغییرات قیمت" @click="openChart(product)" v-if="product.price_history && product.price_history.length > 1" class="text-zinc-400 hover:text-[#ff477e] bg-zinc-900/50 p-2 rounded-lg border border-zinc-800">
                     <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
                   </button>
-                  <a href="tel:02112345678" class="flex items-center justify-center bg-zinc-800 text-white px-4 py-2 rounded-lg text-sm font-bold active:scale-95 transition-transform border border-zinc-700">تماس</a>
+                  <a href="tel:02166393755" class="flex items-center justify-center bg-zinc-800 text-white px-4 py-2 rounded-lg text-sm font-bold active:scale-95 transition-transform border border-zinc-700">تماس</a>
                 </div>
              </div>
           </article>
@@ -625,7 +625,7 @@ const closeChart = () => {
           <h3 class="text-white font-black text-lg mb-1">نیاز به ابعاد یا خدمات خاصی دارید؟</h3>
           <p class="text-zinc-400 text-sm">کارشناسان ما آماده ارائه مشاوره رایگان و ارسال پیش‌فاکتور رسمی هستند.</p>
         </div>
-        <a href="tel:02112345678" class="bg-white text-[#050505] hover:bg-zinc-200 px-6 py-3 rounded-xl font-black transition-colors whitespace-nowrap shadow-xl">
+        <a href="tel:02166393755" class="bg-white text-[#050505] hover:bg-zinc-200 px-6 py-3 rounded-xl font-black transition-colors whitespace-nowrap shadow-xl">
           تماس با کارشناس فروش
         </a>
       </div>

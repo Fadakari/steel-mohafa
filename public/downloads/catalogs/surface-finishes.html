@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>استاندارد تلورانس‌های ابعادی و پرداخت‌های سطحی استیل (2B, BA, No.4, Mirror) | استیل مهفا</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;900&display=swap');
+    
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    
+    body {
+      font-family: 'Vazirmatn', Tahoma, sans-serif;
+      background-color: #f1f5f9;
+      color: #1e293b;
+      line-height: 1.6;
+      padding: 24px;
+    }
+    
+    .action-bar {
+      max-width: 900px;
+      margin: 0 auto 20px auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #0f172a;
+      color: #fff;
+      padding: 12px 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+    
+    .action-bar button, .action-bar a {
+      background: #84012B;
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: bold;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: background 0.2s;
+    }
+    .action-bar button:hover, .action-bar a:hover {
+      background: #a30034;
+    }
+    
+    .sheet {
+      max-width: 900px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+      position: relative;
+    }
+    
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 3px double #84012B;
+      padding-bottom: 20px;
+      margin-bottom: 24px;
+    }
+    
+    .header-logo img {
+      height: 50px;
+      object-fit: contain;
+    }
+    
+    .header-title {
+      text-align: center;
+      flex: 1;
+    }
+    .header-title h1 {
+      font-size: 18px;
+      font-weight: 900;
+      color: #84012B;
+      margin-bottom: 4px;
+    }
+    .header-title p {
+      font-size: 12px;
+      color: #64748b;
+    }
+    
+    .meta-box {
+      text-align: left;
+      font-size: 11px;
+      font-family: monospace;
+      color: #475569;
+      line-height: 1.4;
+    }
+    
+    .section-title {
+      font-size: 15px;
+      font-weight: 800;
+      color: #0f172a;
+      border-right: 4px solid #84012B;
+      padding-right: 10px;
+      margin: 24px 0 12px 0;
+    }
+    
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0;
+      font-size: 12px;
+    }
+    
+    th, td {
+      border: 1px solid #cbd5e1;
+      padding: 8px 10px;
+      text-align: right;
+    }
+    
+    th {
+      background-color: #f8fafc;
+      color: #334155;
+      font-weight: 700;
+    }
+    
+    tr:nth-child(even) {
+      background-color: #f8fafc;
+    }
+    
+    .formula-box {
+      background: #fdf2f4;
+      border: 1px solid #fecdd3;
+      padding: 12px 16px;
+      border-radius: 8px;
+      font-size: 13px;
+      color: #9f1239;
+      margin: 12px 0;
+      line-height: 1.7;
+    }
+    
+    .badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-size: 11px;
+      font-weight: bold;
+    }
+    .badge-pass { background: #dcfce7; color: #166534; }
+    .badge-warn { background: #fef9c3; color: #854d0e; }
+    .badge-fail { background: #fee2e2; color: #991b1b; }
+    
+    .footer {
+      margin-top: 36px;
+      border-top: 1px solid #e2e8f0;
+      padding-top: 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11px;
+      color: #64748b;
+    }
+    
+    @media print {
+      body {
+        background: #fff;
+        padding: 0;
+      }
+      .action-bar {
+        display: none !important;
+      }
+      .sheet {
+        box-shadow: none;
+        padding: 0;
+        max-width: 100%;
+        border-radius: 0;
+      }
+      table {
+        font-size: 10px;
+      }
+      th, td {
+        padding: 5px 6px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="action-bar">
+    <div>
+      <strong>سند مهندسی رسمی استیل مهفا</strong> &nbsp;|&nbsp; <span>MHF-CAT-F04</span>
+    </div>
+    <div style="display: flex; gap: 10px;">
+      <button onclick="window.print()">🖨️ چاپ سند / ذخیره PDF رسمی</button>
+      <a href="https://mohafa.com/standards">بازگشت به سایت</a>
+    </div>
+  </div>
+
+  <div class="sheet">
+    <div class="header">
+      <div class="header-logo">
+        <img src="/header-logo.webp" alt="استیل مهفا" onerror="this.style.display='none'">
+        <div style="font-weight: 900; color: #84012B; font-size: 14px;">استیل مهفا</div>
+      </div>
+      <div class="header-title">
+        <h1>استاندارد تلورانس‌های ابعادی و پرداخت‌های سطحی استیل (2B, BA, No.4, Mirror)</h1>
+        <p>مشخصات زبری سطح Ra، روکش‌های محافظ PVC و رواداری ضخامت و ابعاد طبق ASTM A480</p>
+      </div>
+      <div class="meta-box">
+        <div>Doc No: MHF-CAT-F04</div>
+        <div>Rev: 2026/04</div>
+        <div>Ref: ASTM / DIN</div>
+        <div>Support: 021-66393755</div>
+      </div>
+    </div>
+
+    
+    <div class="formula-box">
+      <strong>استاندارد زبری سطح Ra (Roughness Average):</strong><br>
+      مقدار Ra نشان‌دهنده میانگین حسابی انحرافات زبری سطح به میکرومتر (µm) است. هرچه این عدد کمتر باشد، سطح صیقلی‌تر بوده و چسبندگی باکتری، آلودگی و رسوبات شیمیایی به صفر نزدیک‌تر می‌شود.
+    </div>
+
+    <h2 class="section-title">۱. مشخصات پرداخت‌های سطحی استنلس استیل طبق ASTM A480 / EN 10088-2</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>کد سطح</th>
+          <th>نام تجاری پرداخت</th>
+          <th>میانگین زبری (Ra)</th>
+          <th>روش فرآوری در خط نورد</th>
+          <th>کاربردهای اصلی</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>No.1 (1D)</strong></td>
+          <td>مات نورد گرم</td>
+          <td>۳ تا ۶ µm</td>
+          <td>نورد گرم، آنیل و اسیدشویی شیمیایی</td>
+          <td>مخازن صنعتی سنگین، سازه‌های فلزی، خطوط لوله پتروشیمی</td>
+        </tr>
+        <tr>
+          <td><strong>2B</strong></td>
+          <td>مات صیقلی نورد سرد</td>
+          <td>۰.۱ تا ۰.۵ µm</td>
+          <td>نورد سرد، آنیل، اسیدشویی و پاس پوسته نهایی (Skin Pass)</td>
+          <td>صنایع لبنی، داروسازی، مخازن شراب و سرکه، کارخانجات غذایی</td>
+        </tr>
+        <tr>
+          <td><strong>BA (2R)</strong></td>
+          <td>براق درخشان (Bright Annealed)</td>
+          <td>۰.۰۵ تا ۰.۱ µm</td>
+          <td>آنیل در کوره اتمسفر کنترل‌شده هیدروژن بدون اکسیداسیون</td>
+          <td>لوازم خانگی (اجاق گاز، ماشین ظرفشویی)، قطعات لوکس خودرو</td>
+        </tr>
+        <tr>
+          <td><strong>No.4</strong></td>
+          <td>خش‌دار صنعتی (Satin / Hairline)</td>
+          <td>۰.۲ تا ۰.۶ µm</td>
+          <td>سنباده‌زنی یک‌جهته با تسمه سنباده مش ۱۵۰ الی ۲۴۰</td>
+          <td>کابین آسانسور، درب اتوماتیک، هود آشپزخانه، پله‌برقی، نمای مدرن</td>
+        </tr>
+        <tr>
+          <td><strong>No.8 (8K)</strong></td>
+          <td>سوپر میرور (Super Mirror)</td>
+          <td>کمتر از ۰.۰۲ µm</td>
+          <td>پولیش مکانیکی فوق‌العاده با خمیر آلومینا بدون خط و خش</td>
+          <td>آینه‌های ایمنی بدون شکست، المان‌های معماری دکوراتیو لوکس</td>
+        </tr>
+        <tr>
+          <td><strong>PVD Color</strong></td>
+          <td>پوشش رنگی تیتانیوم</td>
+          <td>تابع سطح زیرین</td>
+          <td>رسوب فیزیکی بخار یون تیتانیوم تحت خلاء (طلایی، دودی، رزگلد)</td>
+          <td>پارتیشن، گنبد و گلدسته، تابلوسازی، مبلمان مدرن استیل</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2 class="section-title">۲. تلورانس‌های ابعادی مجاز شیت‌های استیل طبق استاندارد ASTM A480</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>ضخامت اسمی شیت</th>
+          <th>تلورانس مجاز ضخامت</th>
+          <th>تلورانس مجاز طول (طول فابریک)</th>
+          <th>تلورانس مجاز عرض</th>
+          <th>حداکثر انحراف تختی (Flatness)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>۰.۴ تا ۰.۸ mm</td><td>± ۰.۰۴ mm</td><td>+ ۵ mm / - ۰ mm</td><td>+ ۲ mm / - ۰ mm</td><td>حداکثر ۳ mm در هر متر</td></tr>
+        <tr><td>۱.۰ تا ۱.۵ mm</td><td>± ۰.۰۶ mm</td><td>+ ۵ mm / - ۰ mm</td><td>+ ۲ mm / - ۰ mm</td><td>حداکثر ۴ mm در هر متر</td></tr>
+        <tr><td>۲.۰ تا ۳.۰ mm</td><td>± ۰.۱۰ mm</td><td>+ ۷ mm / - ۰ mm</td><td>+ ۳ mm / - ۰ mm</td><td>حداکثر ۵ mm در هر متر</td></tr>
+        <tr><td>۴.۰ تا ۶.۰ mm</td><td>± ۰.۱۸ mm</td><td>+ ۱۰ mm / - ۰ mm</td><td>+ ۴ mm / - ۰ mm</td><td>حداکثر ۶ mm در هر متر</td></tr>
+        <tr><td>۸.۰ تا ۱۲.۰ mm</td><td>± ۰.۲۵ mm</td><td>+ ۱۵ mm / - ۰ mm</td><td>+ ۵ mm / - ۰ mm</td><td>حداکثر ۸ mm در هر متر</td></tr>
+      </tbody>
+    </table>
+
+
+    <div class="footer">
+      <div>شرکت استیل مهفا - واردات مستقیم ورق، لوله و اتصالات استنلس استیل</div>
+      <div>تهران، بازار آهن شادآباد | ۰۲۱-۶۶۳۹۳۷۵۵ | mohafa.com</div>
+      <div>صفحه ۱ از ۱</div>
+    </div>
+  </div>
+
+</body>
+</html>

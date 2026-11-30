@@ -24,6 +24,8 @@ export default defineEventHandler(async (event) => {
     '/about',
     '/contact',
     '/calculator',
+    '/comparator',
+    '/standards',
     '/blog'
   ]
 

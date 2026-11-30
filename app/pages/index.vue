@@ -52,7 +52,7 @@
             :class="['text-base md:text-lg text-gray-400 max-w-xl leading-relaxed mb-10 transition-all duration-1000 ease-out delay-200', 
                      isHeroDescVisible ? 'opacity-100 translate-y-0' : (isFirstLoad ? 'opacity-0 translate-y-12' : 'opacity-0 -translate-y-12')]"
           >
-            استیل مهفا، زنجیره تامین مطمئن شما برای انواع مقاطع استیل دکوراتیو و صنعتی (گرید ۳۰۴، ۳۱۶ و...). با ضمانت اصالت آلیاژ، بارگیری مستقیم از انبار تهران و استعلام قیمت لحظه‌ای بورس.
+            استیل مهفا، مرجع تخصصی تامین انواع مقاطع استنلس استیل دکوراتیو و صنعتی (گرید ۳۰۴، ۳۱۶ و...). با ضمانت اصالت آلیاژ، بارگیری مستقیم از انبار تهران (شادآباد) و استعلام قیمت لحظه‌ای بازار استیل.
           </p>
 
           <div 
@@ -85,7 +85,7 @@
               <span class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
               تابلوی معاملات زنده
             </h2>
-            <p class="text-xs text-gray-400 mt-1">آخرین به‌روزرسانی: دقایقی پیش از بورس کالا</p>
+            <p class="text-xs text-gray-400 mt-1">آخرین به‌روزرسانی: نرخ روز بازار استیل و مبادی واردات</p>
           </div>
           <button class="text-xs font-medium text-[#ff477e] hover:text-white transition-colors flex items-center gap-1">
             مشاهده لیست کامل
@@ -113,7 +113,117 @@
       </div>
     </section>
 
+    <!-- بخش ابزارهای تعاملی مهندسی و استانداردهای مهفا (Interactive Engineering Suite) -->
+    <section class="relative z-20 max-w-7xl mx-auto px-6 lg:px-8 pb-20">
+      <div class="bg-gradient-to-b from-[#0c0c0e] to-[#070709] border border-white/10 rounded-3xl p-6 md:p-10 shadow-2xl relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-96 h-96 bg-[#84012B]/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 w-96 h-96 bg-cyan-500/5 rounded-full blur-3xl pointer-events-none"></div>
 
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 pb-6 border-b border-white/10 relative z-10">
+          <div>
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#ff477e]/10 border border-[#ff477e]/25 text-[#ff477e] text-xs font-mono font-bold mb-3">
+              ⚡ INTERACTIVE ENGINEERING WORKBENCH
+            </div>
+            <h2 class="text-2xl md:text-4xl font-black text-white tracking-tight">
+              میز ابزارهای آنلاین و <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#ff477e] to-[#ff8fa3]">استانداردهای مهندسی</span>
+            </h2>
+            <p class="text-zinc-400 text-sm max-w-2xl mt-2 leading-relaxed">
+              ابزارهای محاسباتی دقیق، تحلیل شانه به شانه ترکیبات شیمیایی و کاتالوگ‌های مرجع جهت تصمیم‌گیری سریع خریداران و مهندسان صنایع.
+            </p>
+          </div>
+
+          <div class="text-xs font-mono text-zinc-400 hidden lg:block shrink-0">
+            توسعه‌یافته در دپارتمان متالورژی مهفا
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 relative z-10">
+          
+          <!-- کارت ۱: ماشین حساب وزن -->
+          <NuxtLink 
+            to="/calculator"
+            class="group bg-[#050505] border border-white/10 hover:border-[#ff477e]/50 p-6 md:p-8 rounded-2xl transition-all duration-300 flex flex-col justify-between relative overflow-hidden hover:-translate-y-1 shadow-lg"
+          >
+            <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-[#84012B] to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+            <div>
+              <div class="w-14 h-14 rounded-2xl bg-[#84012B]/15 border border-[#ff477e]/30 flex items-center justify-center mb-6 text-2xl group-hover:scale-110 transition-transform">
+                📐
+              </div>
+              <div class="flex items-center gap-2 mb-2">
+                <span class="text-xs font-mono text-[#ff477e] font-bold">CALCULATOR v2.1</span>
+              </div>
+              <h3 class="text-xl font-black text-white mb-3 group-hover:text-[#ff477e] transition-colors">
+                محاسبه‌گر وزن و قیمت استیل
+              </h3>
+              <p class="text-xs md:text-sm text-zinc-400 leading-relaxed mb-6 text-justify">
+                محاسبه لحظه‌ای وزن ورق شیت، رول، لوله‌های درزدار و مانیسمان، قوطی‌های دکوراتیو و میلگرد با فرمول‌های دقیق متالورژیکی و چگالی ۷.۹۳.
+              </p>
+            </div>
+
+            <div class="pt-4 border-t border-white/5 flex items-center justify-between text-xs font-bold text-zinc-300 group-hover:text-white">
+              <span>ورود به ماشین‌حساب</span>
+              <span class="text-[#ff477e] group-hover:translate-x-[-4px] transition-transform">⟵</span>
+            </div>
+          </NuxtLink>
+
+          <!-- کارت ۲: مقایسه‌گر آلیاژها -->
+          <NuxtLink 
+            to="/comparator"
+            class="group bg-[#050505] border border-white/10 hover:border-cyan-500/50 p-6 md:p-8 rounded-2xl transition-all duration-300 flex flex-col justify-between relative overflow-hidden hover:-translate-y-1 shadow-lg"
+          >
+            <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-cyan-500 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+            <div>
+              <div class="w-14 h-14 rounded-2xl bg-cyan-500/10 border border-cyan-500/30 flex items-center justify-center mb-6 text-2xl group-hover:scale-110 transition-transform">
+                ⚖️
+              </div>
+              <div class="flex items-center gap-2 mb-2">
+                <span class="text-xs font-mono text-cyan-400 font-bold">COMPARATOR TOOL</span>
+                <span class="text-[10px] px-2 py-0.5 rounded-full bg-cyan-500/15 text-cyan-300 font-bold">جدید</span>
+              </div>
+              <h3 class="text-xl font-black text-white mb-3 group-hover:text-cyan-400 transition-colors">
+                مقایسه‌گر تعاملی آلیاژها
+              </h3>
+              <p class="text-xs md:text-sm text-zinc-400 leading-relaxed mb-6 text-justify">
+                مقایسه شانه به شانه درصد عناصر Cr, Ni, Mo، تحمل حرارتی تا ۱۱۵۰ درجه، مقاومت اسیدی و نگیر/بگیر بودن گریدهای ۳۰۴، ۳۱۶، ۳۱۰s، ۴۳۰ و ۲۰۱.
+              </p>
+            </div>
+
+            <div class="pt-4 border-t border-white/5 flex items-center justify-between text-xs font-bold text-zinc-300 group-hover:text-white">
+              <span>مقایسه هوشمند گریدهای استیل</span>
+              <span class="text-cyan-400 group-hover:translate-x-[-4px] transition-transform">⟵</span>
+            </div>
+          </NuxtLink>
+
+          <!-- کارت ۳: استانداردها و کاتالوگ‌ها -->
+          <NuxtLink 
+            to="/standards"
+            class="group bg-[#050505] border border-white/10 hover:border-emerald-500/50 p-6 md:p-8 rounded-2xl transition-all duration-300 flex flex-col justify-between relative overflow-hidden hover:-translate-y-1 shadow-lg"
+          >
+            <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-emerald-500 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+            <div>
+              <div class="w-14 h-14 rounded-2xl bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center mb-6 text-2xl group-hover:scale-110 transition-transform">
+                📚
+              </div>
+              <div class="flex items-center gap-2 mb-2">
+                <span class="text-xs font-mono text-emerald-400 font-bold">STANDARDS & PDF</span>
+              </div>
+              <h3 class="text-xl font-black text-white mb-3 group-hover:text-emerald-400 transition-colors">
+                مرجع استانداردها و دانلود کاتالوگ
+              </h3>
+              <p class="text-xs md:text-sm text-zinc-400 leading-relaxed mb-6 text-justify">
+                ماتریس معادل‌سازی کدهای ASTM به DIN آلمان و JIS ژاپن همراه با دانلود کاتالوگ‌های جامع اوزان، ابعاد و هندبوک‌های مقاومت شیمیایی مهفا.
+              </p>
+            </div>
+
+            <div class="pt-4 border-t border-white/5 flex items-center justify-between text-xs font-bold text-zinc-300 group-hover:text-white">
+              <span>مشاهده و دانلود کاتالوگ‌ها</span>
+              <span class="text-emerald-400 group-hover:translate-x-[-4px] transition-transform">⟵</span>
+            </div>
+          </NuxtLink>
+
+        </div>
+      </div>
+    </section>
 
     <section ref="advSectionRef" class="relative z-20 max-w-7xl mx-auto px-6 lg:px-8 pb-16 overflow-hidden">
       
@@ -123,7 +233,7 @@
           <p class="text-zinc-400 font-mono text-sm tracking-widest uppercase">Industrial Supply Infrastructure</p>
         </div>
         <p class="text-gray-400 max-w-md text-sm leading-relaxed text-justify">
-          ما صرفا یک فروشنده نیستیم؛ استیل مهفا با در اختیار داشتن شبکه مستقیم ارتباط با نوردکاران، ریسک خرید آهن‌آلات را برای پروژه‌های ملی به صفر رسانده است.
+          ما صرفا یک واسطه نیستیم؛ استیل مهفا با اتصال مستقیم به شبکه واردکنندگان تراز اول و تامین بدون واسطه، ریسک خرید مقاطع استنلس استیل را برای پروژه‌های صنعتی و دکوراتیو به صفر رسانده است.
         </p>
       </div>
 
@@ -136,7 +246,7 @@
           <div class="relative z-10">
             <h3 class="text-2xl font-black text-white mb-3 tracking-tight">کفِ قیمت بازار (بدون واسطه)</h3>
             <p class="text-zinc-400 text-sm leading-relaxed">
-              تامین مستقیم <strong>ورق استیل، لوله و پروفیل</strong> از مبادی اصلی (بورس کالا و واردکنندگان تراز اول). با حذف دلالان، ما ارزان‌ترین نرخ خروجی از انبار تهران را برای خریدهای تناژ بالا تضمین می‌کنیم.
+              تامین مستقیم <strong>ورق استیل، لوله و پروفیل</strong> از مبادی اصلی (واردکنندگان معتبر و برندهای برتر جهانی). با حذف واسطه‌ها، ما بهترین نرخ خروجی از انبار تهران (شادآباد) را برای خریدهای خرد و تناژ بالا تضمین می‌کنیم.
             </p>
           </div>
           <div class="h-1 w-0 bg-[#84012B] group-hover:w-full transition-all duration-500 absolute bottom-0 left-0"></div>
@@ -218,7 +328,7 @@
       >
         <h2 class="text-3xl md:text-4xl font-black text-white mb-4 uppercase tracking-tighter">الگوریتم <span class="text-[#ff477e]">تامین و لجستیک</span></h2>
         <p class="text-zinc-400 max-w-2xl text-sm md:text-base leading-relaxed">
-          تبدیل فرآیند سنتی خرید آهن‌آلات به یک فلوچارت مهندسی‌شده؛ از سورسینگ در بورس کالا تا تحویل در سایت پروژه با تاییدیه متالورژی.
+          تبدیل فرآیند سنتی خرید مقاطع استیل به یک فلوچارت مهندسی‌شده؛ از سورسینگ مستقیم از واردکنندگان تا تحویل در سایت پروژه با تاییدیه متالورژی.
         </p>
       </div>
 
@@ -236,7 +346,7 @@
           </div>
           <h3 class="text-xl font-black text-white mb-4">سورسینگ و کشف قیمت</h3>
           <p class="text-zinc-400 text-sm leading-relaxed text-justify">
-            رصد لحظه‌ای <strong>بورس کالا</strong> و انبارهای مبدا. تحلیل نوسانات ارزی برای ارائه <strong>بهترین قیمت ورق و لوله استیل</strong> در تناژ درخواستی شما.
+            رصد لحظه‌ای <strong>نرخ روز ارز، بورس فلزات لندن (LME)</strong> و انبار واردکنندگان برای ارائه <strong>بهترین قیمت ورق و لوله استیل</strong> در تناژ درخواستی شما.
           </p>
         </article>
 
@@ -571,7 +681,7 @@
           
           <div class="text-zinc-400 text-sm md:text-base leading-loose space-y-7 text-justify pb-12">
             <p>
-              صنعت فولاد نیازمند شفافیت در قیمت‌گذاری و تضمین اصالت متریال است. مجموعه <strong>استیل مهفا</strong> به عنوان یکی از مراجع اصلی تامین و توزیع مقاطع استنلس استیل در بازار آهن شادآباد و پامنار، بستری امن برای <strong>خرید ورق استیل</strong>، لوله، پروفیل و اتصالات صنعتی فراهم کرده است. ما با حذف واسطه‌های سنتی، امکان استعلام لحظه‌ای <strong>قیمت روز آهن‌آلات</strong> را بر اساس نوسانات بورس کالا و نرخ ارز جهانی برای پیمانکاران، کارخانجات و کارگاه‌های تولیدی مهیا ساخته‌ایم.
+              صنعت فولاد نیازمند شفافیت در قیمت‌گذاری و تضمین اصالت متریال است. مجموعه <strong>استیل مهفا</strong> به عنوان یکی از مراجع اصلی تامین و توزیع مقاطع استنلس استیل در بازار آهن شادآباد و پامنار، بستری امن برای <strong>خرید ورق استیل</strong>، لوله، پروفیل و اتصالات صنعتی فراهم کرده است. ما با حذف واسطه‌های سنتی، امکان استعلام لحظه‌ای <strong>قیمت روز استیل و آهن‌آلات</strong> را بر اساس نوسانات بازار فلزات، نرخ روز ارز و استعلام مستقیم از انبار واردکنندگان برای پیمانکاران، کارخانجات و کارگاه‌های تولیدی مهیا ساخته‌ایم.
             </p>
             
             <h3 class="text-xl font-bold text-zinc-200 mt-8 mb-4 border-b border-white/5 pb-2 inline-block">تنوع گریدها در خرید ورق استیل (شیت و رول)</h3>
@@ -662,7 +772,7 @@ const isTrustVisible = ref(false)
 const faqs = ref([
   {
     question: 'قیمت ورق و لوله استیل در سایت به‌روز است یا نیاز به استعلام دارد؟',
-    answer: 'با توجه به نوسانات قیمت ارز و بورس کالا، قیمت‌های تابلوی معاملات زنده استیل مهفا به صورت روزانه آپدیت می‌شوند. با این حال، برای ثبت سفارش نهایی و دریافت پیش‌فاکتور دقیق همراه با تخفیف تناژ، تماس با دفتر فروش الزامی است.'
+    answer: 'با توجه به نوسانات لحظه‌ای نرخ ارز و قیمت روز بازار استیل، قیمت‌های تابلوی معاملات زنده استیل مهفا به صورت روزانه آپدیت می‌شوند. با این حال، برای ثبت سفارش نهایی و دریافت پیش‌فاکتور دقیق همراه با تخفیف تناژ، تماس با دفتر فروش الزامی است.'
   },
   {
     question: 'چطور از اصالت آلیاژ استیل (۳۰۴، ۳۱۶ و...) مطمئن شویم؟',
@@ -801,24 +911,24 @@ const localBusinessSchema = computed(() => {
         {
           "@type": "Offer",
           "itemOffered": {
-            "@type": "Product",
-            "name": "ورق استیل",
+            "@type": "Service",
+            "name": "فروش و تامین ورق استیل",
             "url": "https://mohafa.com/category/ورق-استیل"
           }
         },
         {
           "@type": "Offer",
           "itemOffered": {
-            "@type": "Product",
-            "name": "لوله استیل صنعتی",
+            "@type": "Service",
+            "name": "فروش و تامین لوله استیل صنعتی",
             "url": "https://mohafa.com/category/لوله-استیل"
           }
         },
         {
           "@type": "Offer",
           "itemOffered": {
-            "@type": "Product",
-            "name": "پروفیل و دکوراتیو استیل",
+            "@type": "Service",
+            "name": "فروش و تامین پروفیل و دکوراتیو استیل",
             "url": "https://mohafa.com/category/پروفیل-استیل/پروفیل-استیل-دکوراتیو"
           }
         }

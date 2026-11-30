@@ -13,7 +13,7 @@ useHead({
   link: [
     {
       rel: 'canonical',
-      href: 'https://steelmahfa.ir/tools/steel-weight-calculator'
+      href: 'https://mohafa.com/calculator'
     }
   ]
 })
